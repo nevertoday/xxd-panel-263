@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 263｜Commemorative Seal: compresses the subject of a photo into one small commemorative stamp, cultural seal or miniature story window in vintage mid-century modern graphic style — purified simple geometric forms, flat colour shapes, silhouettes and a few engraved lines, with perforated edges, frame lines or badge outlines only where they add a collectible feel, paper texture, engraved and screen-print grain, misregistration and uneven ink, a limited warm, nostalgic palette distilled from the photo on a very light paper-like ground, extreme white space, and tiny stamp-style captions, numbers or travel notes. No 3D, gradients or realistic lighting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-263 or asks for commemorative stamp, mid-century seal or engraved-print miniature illustration from a photo.",
-  "short_description": "纪念图章：把照片主体收成一枚小尺度的中世纪现代风纪念图章，四周是极端留白",
+  "short_description": "齿孔小票面·雕版刻线·纪念首日封：把照片主体收成一枚小尺度的中世纪现代风纪念图章，四周是极端留白",
   "zh-CN": {
-    "name": "纪念图章",
+    "name": "齿孔小票面·雕版刻线·纪念首日封",
+    "old_name": "纪念图章",
+    "open": "好好的照片，到了下半截却给自己标上了面值，还盖了邮戳。一件旧物缩进带锯齿的小框里，贴在泛黄的纸上。",
+    "points": [
+      {
+        "title": "波浪线跨出了齿孔",
+        "text": "火漆信封那张，几道细波浪线从红褐色票框右边缘伸出来。它们穿过浅米褐色的锯齿边，划到了外头的米白底纸上。这几笔把票框里外接在了一起，邮票看着就像贴牢在纸上了。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "把杂物留在票外",
+        "text": "棒球奖牌那张，锯齿框里铺着斑驳的深蓝灰油墨，原图背后的旧皮手套和棒球全都没画。杂物一少，铜奖牌就把票心撑开了，牌面上的击球浮雕也看得清清楚楚。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "关键是把杂景和写实光影都舍掉，只留住核心那一件。缩进带齿孔的小框里，用雕版刻线和少数专色重画一遍，四周再空出大片旧纸，日常小物就有了珍藏的分量。",
+    "trick_prompt": "复古纪念邮票插画，浅米旧纸大留白，居中锯齿方框。舍弃杂景，将主体提纯为雕版刻线与平面色块，用少数专色套印，票边压跨框波浪邮戳与面值数字。",
+    "when": "单件旧物或者老建筑的照片：一只火漆信封、一枚旧奖牌、一角木雕。",
     "tagline": "把照片主体收成一枚小小的纪念图章，像一件被收藏起来的文化纪念品。",
     "look": "原图被压缩成一个小世界：一枚纪念邮票式图像、一枚文化收藏图章或一个微型叙事窗口。造型是中世纪现代风的平面设计：简洁几何形、平面色块、剪影和少量刻线，只有在增加收藏感时才加齿孔边、框线或徽章轮廓。看得见纸纹、版画刻线、旧印刷颗粒、套印误差和不太均匀的油墨，没有 3D、渐变和写实光影。颜色从照片提纯成温暖、怀旧的有限几种，底色是极浅的纸本色。图章很小，可居中、偏心、贴边或被裁切，四周是大片空白；上面有几处很小的纪念短句、邮票式标注或编号。",
     "traits": ["纪念图章", "中世纪现代", "版画颗粒", "小世界", "极端留白", "收藏感"],
