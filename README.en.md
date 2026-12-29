@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 263｜Commemorative Seal
+# XXD Panel 263｜Perforated Stamp · Engraved Linework · First-Day Cover
 
 **Compresses your subject into one small commemorative seal, like a cultural keepsake put away.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The photo looks perfectly ordinary, until its lower half turns itself into a stamp bearing a face value and a postmark. An old object shrinks into a little frame with perforated edges and is stuck onto yellowed paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="Waves spill past the perforations"><br><strong>Waves spill past the perforations</strong><br>In the wax-sealed envelope image, a few fine wavy lines extend from the right edge of the reddish-brown stamp frame. They cross the pale beige perforated edge and run out onto the ivory backing paper. Those strokes link the inside and outside of the frame, so the stamp looks firmly attached to the paper.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="Leave the clutter outside the stamp"><br><strong>Leave the clutter outside the stamp</strong><br>In the baseball medal image, the perforated frame is filled with mottled dark blue-grey ink, while the old leather glove and baseball behind the medal in the original photo are left out. With less clutter, the bronze medal has room to fill the centre of the stamp, and the relief of a batter hitting the ball is easy to see.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The key is to leave out the busy setting and realistic light and shadow, keeping only the central object. Shrink it into a little perforated frame, then redraw it with engraved linework and a few spot colours. Leave plenty of aged paper around it, and an everyday object takes on the weight of a keepsake.
+
+Copy this line:
+
+> Vintage commemorative stamp illustration, generous negative space on pale beige aged paper, a centred rectangular frame with perforated edges. Leave out the busy setting; reduce the subject to engraved linework and flat colour shapes, overprinted in a few spot colours. Wavy postmark lines cross the edge of the stamp, with a denomination printed on it.
+
+**When to use it:** Photos of a single old object or an old building: a wax-sealed envelope, an old medal, a corner of a wood carving.
+
+**Formerly:** Commemorative Seal<br>**Keywords:** Commemorative seal · Mid-century modern · Engraved print grain · Small world · Extreme white space · Collectible feel
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 263 prompt.
 
-- **What it looks like:** The photo becomes a small world: a commemorative stamp-like image, a cultural collector's seal or a tiny story window. The drawing follows mid-century modern graphic design: simple geometric forms, flat colour shapes, silhouettes and a few engraved lines, with perforated edges, frame lines or badge outlines added only when they make it feel more collectible. Paper texture, engraved lines, old print grain, misregistration and slightly uneven ink are visible; there is no 3D, no gradient and no realistic lighting. Colours from the photo are refined into a few warm, nostalgic ones on a very light, paper-like ground. The seal is small, centred, off-centre, against the edge or cropped, surrounded by wide empty space, with a few tiny commemorative phrases, stamp-style labels or numbers.
-- **Keywords:** Commemorative seal · Mid-century modern · Engraved print grain · Small world · Extreme white space · Collectible feel
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

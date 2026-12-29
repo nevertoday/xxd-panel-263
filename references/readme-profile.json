@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 263｜Commemorative Seal: compresses the subject of a photo into one small commemorative stamp, cultural seal or miniature story window in vintage mid-century modern graphic style — purified simple geometric forms, flat colour shapes, silhouettes and a few engraved lines, with perforated edges, frame lines or badge outlines only where they add a collectible feel, paper texture, engraved and screen-print grain, misregistration and uneven ink, a limited warm, nostalgic palette distilled from the photo on a very light paper-like ground, extreme white space, and tiny stamp-style captions, numbers or travel notes. No 3D, gradients or realistic lighting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-263 or asks for commemorative stamp, mid-century seal or engraved-print miniature illustration from a photo.",
+  "skill_description": "XXD Panel 263｜Perforated Stamp · Engraved Linework · First-Day Cover: compresses the subject of a photo into one small commemorative stamp, cultural seal or miniature story window in vintage mid-century modern graphic style — purified simple geometric forms, flat colour shapes, silhouettes and a few engraved lines, with perforated edges, frame lines or badge outlines only where they add a collectible feel, paper texture, engraved and screen-print grain, misregistration and uneven ink, a limited warm, nostalgic palette distilled from the photo on a very light paper-like ground, extreme white space, and tiny stamp-style captions, numbers or travel notes. No 3D, gradients or realistic lighting. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-263 or asks for commemorative stamp, mid-century seal or engraved-print miniature illustration from a photo.",
   "short_description": "齿孔小票面·雕版刻线·纪念首日封：把照片主体收成一枚小尺度的中世纪现代风纪念图章，四周是极端留白",
   "zh-CN": {
     "name": "齿孔小票面·雕版刻线·纪念首日封",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Commemorative Seal",
+    "name": "Perforated Stamp · Engraved Linework · First-Day Cover",
+    "old_name": "Commemorative Seal",
+    "open": "The photo looks perfectly ordinary, until its lower half turns itself into a stamp bearing a face value and a postmark. An old object shrinks into a little frame with perforated edges and is stuck onto yellowed paper.",
+    "points": [
+      {
+        "title": "Waves spill past the perforations",
+        "text": "In the wax-sealed envelope image, a few fine wavy lines extend from the right edge of the reddish-brown stamp frame. They cross the pale beige perforated edge and run out onto the ivory backing paper. Those strokes link the inside and outside of the frame, so the stamp looks firmly attached to the paper.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Leave the clutter outside the stamp",
+        "text": "In the baseball medal image, the perforated frame is filled with mottled dark blue-grey ink, while the old leather glove and baseball behind the medal in the original photo are left out. With less clutter, the bronze medal has room to fill the centre of the stamp, and the relief of a batter hitting the ball is easy to see.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "The key is to leave out the busy setting and realistic light and shadow, keeping only the central object. Shrink it into a little perforated frame, then redraw it with engraved linework and a few spot colours. Leave plenty of aged paper around it, and an everyday object takes on the weight of a keepsake.",
+    "trick_prompt": "Vintage commemorative stamp illustration, generous negative space on pale beige aged paper, a centred rectangular frame with perforated edges. Leave out the busy setting; reduce the subject to engraved linework and flat colour shapes, overprinted in a few spot colours. Wavy postmark lines cross the edge of the stamp, with a denomination printed on it.",
+    "when": "Photos of a single old object or an old building: a wax-sealed envelope, an old medal, a corner of a wood carving.",
     "tagline": "Compresses your subject into one small commemorative seal, like a cultural keepsake put away.",
     "look": "The photo becomes a small world: a commemorative stamp-like image, a cultural collector's seal or a tiny story window. The drawing follows mid-century modern graphic design: simple geometric forms, flat colour shapes, silhouettes and a few engraved lines, with perforated edges, frame lines or badge outlines added only when they make it feel more collectible. Paper texture, engraved lines, old print grain, misregistration and slightly uneven ink are visible; there is no 3D, no gradient and no realistic lighting. Colours from the photo are refined into a few warm, nostalgic ones on a very light, paper-like ground. The seal is small, centred, off-centre, against the edge or cropped, surrounded by wide empty space, with a few tiny commemorative phrases, stamp-style labels or numbers.",
     "traits": ["Commemorative seal", "Mid-century modern", "Engraved print grain", "Small world", "Extreme white space", "Collectible feel"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "記念の印章",
-    "tagline": "写真の主役を小さな記念の印章にします。大切にしまわれた文化の記念品のように。",
+    "name": "目打ち切手・版画の刻線・記念初日カバー",
+    "old_name": "記念の印章",
+    "open": "写真の下半分には、額面が入り、消印まで押されています。古い品物が、ぎざぎざの小さな枠に収まり、黄ばんだ紙の上に貼られています。",
+    "points": [
+      {
+        "title": "波線が目打ちを越える",
+        "text": "封蝋の封筒の絵では、細い波線が何本か、赤褐色の切手枠の右端から伸びています。淡い黄褐色のぎざぎざした縁を越えて、外側の生成り色の紙にまで届いています。この線が枠の内と外をつなぎ、切手が紙にしっかり貼られているように見えます。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "雑多なものは切手の外へ",
+        "text": "野球のメダルの絵では、ぎざぎざの枠の中に、まだらな濃い青灰色のインクが広がっています。元の写真の後ろにあった古い革のグローブとボールは、どちらも描かれていません。余計なものが減ったぶん、銅のメダルが切手の中心を大きく占め、メダル面の打者のレリーフもよく見えます。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "ポイントは、雑多な背景も写実的な光と影も省き、中心になる品物だけを残すことです。目打ちのある小さな枠に収め、版画の刻線と少数の特色で描き直し、周りには古びた紙の余白をたっぷり取ります。すると、身近な小物にも、珍しく大切な品のような存在感が生まれます。",
+    "trick_prompt": "レトロな記念切手のイラスト。淡い生成り色の古紙に大きな余白、中央にぎざぎざの四角い枠。雑多な背景を省き、モチーフを版画の刻線と平面的な色面に整理し、少数の特色を重ね刷りする。切手の縁をまたぐ波形の消印と額面の数字。",
+    "when": "古い品物や古い建物がひとつ写った写真に。封蝋の封筒、古いメダル、木彫りの一角など。",
+    "tagline": "写真の主役を小さな記念切手にまとめ、しまっておきたくなる文化の品のように見せます。",
     "look": "写真は小さな世界に圧縮されます：記念切手のような図像、文化的な収集用の印章、あるいは小さな物語の窓です。描き方はミッドセンチュリーモダンのグラフィックデザインで、シンプルな幾何形、平らな色面、シルエット、わずかな彫りの線でできています。目打ちの縁、枠線、バッジの輪郭は、コレクションらしさを高めるときだけ加えます。紙の質感、版画の彫り線、古い印刷の粒子、版ずれ、少しむらのあるインクが見え、3D やグラデーション、写実的な光と影はありません。写真の色は温かく懐かしい数色に精製し、ごく淡い紙のような地に置きます。印章は小さく、中央でも、ずらしても、端に寄せても、切れてもよく、まわりは広い空白で、小さな記念の言葉、切手風の表記、番号がいくつか入ります。",
-    "traits": ["記念の印章", "ミッドセンチュリーモダン", "版画の粒子", "小さな世界", "極端な余白", "コレクション感"],
+    "traits": ["記念切手", "ミッドセンチュリーモダン", "版画の刻線", "小さな世界", "大胆な余白", "コレクションしたくなる感じ"],
     "good": [
       "文化的な個性のあるランドマークや建物：塔、教会、古い橋、灯台",
       "その土地を象徴するもの：シラサギ、ロープウェイ、地元の花束、漁船",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "기념 인장",
-    "tagline": "사진 속 주인공을 작은 기념 인장으로 압축합니다. 소중히 보관된 문화 기념품처럼.",
+    "name": "톱니 우표 · 판화 선각 · 기념 초일 봉투",
+    "old_name": "기념 인장",
+    "open": "평범한 사진이 아래쪽에서는 액면가를 달고 소인까지 찍혀 있어요. 낡은 물건 하나가 톱니 테두리의 작은 틀 안으로 쏙 들어가 누렇게 바랜 종이 위에 붙어 있어요.",
+    "points": [
+      {
+        "title": "물결선이 톱니 밖으로",
+        "text": "봉랍 편지봉투 그림에서는 가느다란 물결선 몇 줄이 적갈색 우표 테두리 오른쪽 가장자리에서 뻗어 나와요. 옅은 갈색 톱니 모양 가장자리를 지나 미색 바탕 종이까지 이어져요. 이 선들이 우표 안팎을 연결해서 종이에 단단히 붙은 것처럼 보여요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "잡동사니는 우표 밖에",
+        "text": "야구 메달 그림에서는 톱니 틀 안에 얼룩진 짙은 청회색 잉크가 깔려 있고, 원본 사진 뒤쪽의 낡은 가죽 글러브와 야구공은 모두 빠져 있어요. 주변 물건이 줄어드니 구릿빛 메달이 우표 한가운데를 시원하게 차지하고, 메달에 새긴 공을 치는 장면의 부조도 또렷하게 보여요.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "핵심은 주변 잡동사니와 사실적인 빛과 그림자를 덜어 내고, 중심이 되는 물건 하나만 남기는 거예요. 톱니 틀 안에 작게 넣고 판화의 선각과 몇 가지 별색으로 다시 그린 다음, 주변에 낡은 종이를 넉넉히 비워 두면 평범한 작은 물건도 간직하고 싶은 무게감을 얻어요.",
+    "trick_prompt": "복고풍 기념 우표 일러스트, 옅은 미색 낡은 종이의 넓은 여백, 중앙의 톱니 사각 틀. 주변 잡동사니를 덜어 내고 주인공을 판화의 선각과 평면 색면으로 정리해 몇 가지 별색을 겹쳐 찍기, 우표 가장자리를 넘어 틀 밖까지 뻗는 물결 소인과 액면 숫자.",
+    "when": "낡은 물건 하나나 오래된 건물 사진에 잘 맞아요. 봉랍을 찍은 편지봉투 하나, 오래된 메달 하나, 목각의 한 귀퉁이 같은 소재예요.",
+    "tagline": "사진 속 주인공을 작은 기념 우표로 압축해, 간직해 둔 문화 기념품처럼 보여요.",
     "look": "사진은 작은 세계로 압축됩니다: 기념우표 같은 이미지, 문화 수집용 인장, 혹은 작은 이야기의 창입니다. 그림은 미드센추리 모던 그래픽 디자인을 따라 단순한 기하 도형, 납작한 색면, 실루엣, 몇 줄의 판화 선으로 이루어지고, 우표 톱니 가장자리나 테두리선, 배지 윤곽은 소장품 느낌을 더할 때만 넣습니다. 종이 결, 판화 선, 옛 인쇄 입자, 어긋난 인쇄, 살짝 고르지 않은 잉크가 보이며 3D, 그라데이션, 사실적인 빛과 그림자는 없습니다. 사진의 색은 따뜻하고 향수 어린 몇 가지로 정제해 아주 옅은 종이 같은 바탕에 놓습니다. 인장은 작고, 가운데에 두거나 비켜 두거나 가장자리에 붙이거나 잘려도 되며, 둘레는 넓은 빈 공간이고 작은 기념 문구, 우표식 표기, 번호가 몇 군데 들어갑니다.",
-    "traits": ["기념 인장", "미드센추리 모던", "판화 입자", "작은 세계", "극단적 여백", "소장품 느낌"],
+    "traits": ["기념 우표", "미드센추리 모던", "판화 질감", "작은 세계", "극단적인 여백", "수집품 같은 느낌"],
     "good": [
       "문화적 개성이 있는 랜드마크나 건물: 탑, 성당, 오래된 다리, 등대",
       "한 지역을 상징하는 대상: 백로, 케이블카, 그 지역 꽃다발, 고깃배",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "الختم التذكاري",
-    "tagline": "يضغط عنصر صورتك في ختم تذكاري صغير، كتذكار ثقافي محفوظ بعناية.",
+    "name": "إطار طابع مسنّن · خطوط محفورة · مظروف اليوم الأول",
+    "old_name": "الختم التذكاري",
+    "open": "في النصف السفلي من صورة جميلة، تظهر القيمة الاسمية وختم البريد. ينكمش غرض قديم داخل إطار صغير مسنّن، ويلتصق بالورق المصفر.",
+    "points": [
+      {
+        "title": "خطوط متموجة تتجاوز الثقوب",
+        "text": "في صورة المظروف المختوم بالشمع، تمتد بضعة خطوط متموجة رفيعة من الحافة اليمنى لإطار الطابع ذي اللون البني المحمر. تعبر الحافة المسننة بلون بيج فاتح، ثم تصل إلى الورق العاجي خارج الإطار. تصل هذه الخطوط بين داخل الإطار وخارجه، فيبدو الطابع ملتصقاً بالورق بإحكام.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "الأغراض تبقى خارج الطابع",
+        "text": "في صورة ميدالية البيسبول، يمتلئ داخل الإطار المسنّن بحبر أزرق رمادي داكن متبقّع، ولا يظهر فيه قفاز البيسبول الجلدي القديم ولا كرة البيسبول من خلفية الصورة الأصلية. ومع اختفاء الأغراض المحيطة، تملأ الميدالية النحاسية قلب الطابع، ويظهر النقش البارز لشخص يضرب الكرة بوضوح.",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "يكمن السر في حذف الخلفية المزدحمة والإضاءة الواقعية، والإبقاء على الغرض الأساسي وحده. يوضع داخل إطار صغير ذي ثقوب، ثم يعاد رسمه بخطوط محفورة وألوان طباعة خاصة قليلة، مع ترك مساحة واسعة من الورق القديم حوله. وهكذا يكتسب غرض يومي مكانة قطعة جديرة بالاقتناء.",
+    "trick_prompt": "رسم توضيحي لطابع تذكاري عتيق، مساحة واسعة فارغة من ورق قديم بلون بيج فاتح، إطار مستطيل مسنّن في الوسط. احذف الخلفية المزدحمة، واختزل العنصر الأساسي إلى خطوط محفورة ومساحات لونية مسطحة، واستخدم طباعة متراكبة بألوان طباعة خاصة قليلة، مع ختم بريد متموج مطبوع على حافة الطابع وعابر لإطاره ورقم القيمة الاسمية.",
+    "when": "صور غرض قديم واحد أو مبنى قديم: مظروف مختوم بالشمع، ميدالية قديمة، زاوية من نقش خشبي.",
+    "tagline": "يحوّل العنصر المحوري في الصورة إلى طابع تذكاري صغير، كقطعة ثقافية محفوظة للاقتناء.",
     "look": "تتحول الصورة إلى عالم صغير: صورة كطابع تذكاري، أو ختم ثقافي للمقتنين، أو نافذة صغيرة على حكاية. يتبع الرسم أسلوب التصميم الغرافيكي الحديث لمنتصف القرن العشرين: أشكال هندسية بسيطة ومساحات لونية مسطّحة وظلال وبضعة خطوط محفورة، ولا تُضاف الحواف المثقّبة أو خطوط الإطار أو حدود الشارات إلا حين تزيد إحساس المقتنى. يظهر ملمس الورق وخطوط الحفر وحبيبات الطباعة القديمة وانزياح الألوان وحبر غير متساوٍ قليلاً؛ ولا أبعاد ثلاثية ولا تدرجات ولا إضاءة واقعية. تُصفّى ألوان الصورة إلى ألوان قليلة دافئة تبعث الحنين على أرضية فاتحة جداً تشبه الورق. الختم صغير، في الوسط أو بعيداً عنه أو ملاصقاً للحافة أو مقتطعاً، يحيط به فراغ واسع، ويحمل بضع عبارات تذكارية صغيرة أو تسميات على طريقة الطوابع أو أرقاماً.",
-    "traits": ["ختم تذكاري", "حداثة منتصف القرن", "حبيبات الطباعة المحفورة", "عالم صغير", "فراغ أبيض شديد", "طابع المقتنيات"],
+    "traits": ["طابع تذكاري", "حداثة منتصف القرن", "ملمس طباعي محبّب", "عالم صغير", "مساحة بيضاء شاسعة", "إحساس بالاقتناء"],
     "good": [
       "معالم أو مبانٍ ذات هوية ثقافية: برج، كنيسة، جسر قديم، منارة",
       "أشياء ترمز إلى مكان: بلشون أبيض، عربة تلفريك، باقة زهور محلية، قارب صيد",
